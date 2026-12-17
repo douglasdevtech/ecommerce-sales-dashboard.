@@ -1,1 +1,1 @@
-# ecommerce-sales-dashboard.
+![Capa do Projeto](e-commercepng.webp)
